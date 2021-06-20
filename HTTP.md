@@ -1,6 +1,6 @@
 <h2> Retrieving data </h2>
 
-#### HTTP Endpoints
+#### Endpoints
 
 The HTTP endpoints for retrieving Data are as follows, 
 - `http://[Your Quests ip]:53502/data` <br> will give you the standard json output with all the information.
