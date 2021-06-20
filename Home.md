@@ -1,1 +1,1 @@
-Welcome to the streamer-tools wiki!
+<h2> Welcome to the streamer-tools wiki! </h2>

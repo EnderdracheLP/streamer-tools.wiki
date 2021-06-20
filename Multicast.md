@@ -1,5 +1,7 @@
-### Getting Mod Info and Connection Information
-The mod will send a Multicast Response out to the network on `232.0.53.5:53500` using the UDP Protocol any application wanting to receive the response have to subscribe to that IP and listen on the port.
+<h2> Getting Mod Info and Connection Information </h2>
+
+- The mod will send a Multicast Response out to the network on `232.0.53.5:53500` using the UDP Protocol. 
+- Any application wanting to receive the response have to subscribe to that IP and listen on the port.
 
 Here's a simple NodeJS example for it
 
@@ -50,7 +52,7 @@ function GetLocalIPs() {                    // This will get the IPs of all netw
 }
 ```
 
-This should give a response similar to this
+##### This should give a response similar to this
 
 ```json
 {

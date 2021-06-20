@@ -1,5 +1,8 @@
-### Json format
-Example response:
+<h2> Json format </h2>
+
+The mod will send all it's data responses (except Images) as JSON following the format listed below.
+
+#### Example JSON response:
 ```json
 {
     "location": 5,              // 0 = Menu, 1 = in song, 2 = mp in song, 3 = tutorial, 4 = campaign, 5 = in mp lobby
