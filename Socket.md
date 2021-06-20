@@ -1,7 +1,5 @@
 <h2> Retrieving data </h2>
 
-### Sockets
-
 - Connect via a Socket to `[Your Quests ip]:53501`.
 - 4 bytes will be sent which give you the length of the response (as int). 
 - Then you can read the rest of the data. 
