@@ -59,7 +59,7 @@ function GetLocalIPs() {                    // This will get the IPs of all netw
     "ModID":"streamer-tools",
     "ModVersion":"0.1.0",
     "Socket":"192.168.188.30:53501",
-    "HTTP":"192.168.188.30:53502"
+    "HTTP":"192.168.188.30:53502",
     "Socketv6":"2345:0425:2CA1:0000:0000:0567:5673:23b5:53501",
     "HTTPv6":"[2345:0425:2CA1:0000:0000:0567:5673:23b5]:53502"
 }
