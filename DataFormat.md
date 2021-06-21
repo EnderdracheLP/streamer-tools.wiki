@@ -30,7 +30,7 @@ The mod will send all it's data responses (except Images) as JSON following the 
     "goodCuts": 282,         // How many blocks have been cut right
     "badCuts": 9,            // How many blocks have been cut wrong
     "missedNotes": 33,       // How many blocks have been missed
-    "fps": 72,                // FPS of the game
+    "fps": 72,               // FPS of the game
     "configFetched":true     // Set to false if Settings are changed in-game and haven't been fetched yet
 
 }
