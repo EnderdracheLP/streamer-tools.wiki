@@ -8,7 +8,7 @@ The HTTP endpoints for retrieving Data are as follows,
 - `http://[Your Quests ip]:53502/cover/cover.png` <br>coverImage as png file.
 - `http://[Your Quests ip]:53502/cover/base64` <br> for receiving the image as jpg encoded in base64 starting with the `data:image/jpg;base64,` header.
 - `http://[Your Quests ip]:53502/cover/base64/png` <br> for receiving the image as png encoded in base64 starting with the `data:image/png;base64,` header.
-- `http://[Your Quests ip]:53502/info` <br> Show same info as [Multicast](https://github.com/EnderdracheLP/streamer-tools/wiki/Multicast#-getting-mod-info-and-connection-information-) (mod version, ...)
+- `http://[Your Quests ip]:53502/info` <br> Show same info as [Multicast](https://github.com/EnderdracheLP/streamer-tools/wiki/Multicast#-getting-mod-info-and-connection-information-) (mod version, ...) as Json
 
 ##### Image Data Format
 
