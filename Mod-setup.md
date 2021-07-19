@@ -2,10 +2,9 @@
 Make sure you have BMBF installed
 
 # Mod installation
-Download [the latest Streamer tools mod](https://github.com/EnderdracheLP/streamer-tools/releases/latest)
-Open BMBF on your PC:
-1. Open BMBF on your Quest and open the tools tab
-2. On your PC type the link shown in the top right of BMBF
+1. Download [the latest Streamer tools mod](https://github.com/EnderdracheLP/streamer-tools/releases/latest)
+2. Open BMBF on your Quest and open the tools tab
+3. On your PC type the link shown in the top right of BMBF
 
 You should be greeted with a upload page. If you get any error refeer to [the BSMG wiki](https://bsmg.wiki/quest-modding.html#bmbf-web-interface-not-loading)
 
