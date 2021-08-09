@@ -1,5 +1,6 @@
 # Preface
-Make sure you have BMBF installed
+Make sure you have BMBF installed.
+Also the mod does NOT allow you to stream your gameplay directly from beat saber to the client. You'll have to use Oculus built in casting feature.
 
 # Mod installation
 1. Download [the latest Streamer tools mod](https://github.com/EnderdracheLP/streamer-tools/releases/latest)
