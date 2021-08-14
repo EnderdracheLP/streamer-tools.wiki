@@ -4,6 +4,7 @@
 
 The HTTP endpoints for retrieving Data are as follows, 
 - `http://[Your Quests ip]:53502/data` <br> will give you the standard json output with all the information.
+- `http://[Your Quests ip]:53502/positions` <br> will give you saber and head positions as json. May crash the game
 - `http://[Your Quests ip]:53502/cover/cover.jpg` <br> coverImage as jpg file.
 - `http://[Your Quests ip]:53502/cover/cover.png` <br>coverImage as png file.
 - `http://[Your Quests ip]:53502/cover/base64` <br> for receiving the image as jpg encoded in base64 starting with the `data:image/jpg;base64,` header.
